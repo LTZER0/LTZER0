@@ -9,7 +9,7 @@
 
   <br><br>
 
-  <img src="https://media.giphy.com/media/qgQUggCGvnkNC/giphy.gif" width="200" />
+  <img src="https://media.giphy.com/media/qgQUggCGvnkNC/giphy.gif" width="180" />
 </div>
 
 <br/>
@@ -18,18 +18,30 @@
 
 ### 👨‍💻 Sobre mim
 
-Sou **Lucas Henrique dos Santos Caixeta**, tenho 16 anos e sou de Goiás. Atualmente, curso o Ensino Médio integrado ao Técnico em **Desenvolvimento de Sistemas** no SESI/SENAI. Tenho um forte foco e paixão por **Desenvolvimento de Jogos**, estudando lógica, algoritmos e arquitetura de software para criar projetos reais, otimizados e divertidos.
+Sou **Lucas Henrique dos Santos Caixeta**, tenho 16 anos e sou de Goiás. Atualmente, curso o Ensino Médio integrado ao Técnico em **Desenvolvimento de Sistemas** no SESI/SENAI. 
+
+Tenho um forte foco e paixão por **Desenvolvimento de Jogos**, estudando lógica, algoritmos e arquitetura de software para criar projetos reais, otimizados e divertidos.
 
 <br/>
 
 ### 🚀 Grandes Projetos
 
 <div align="center">
-  
-  <a href="https://www.agencianoxus.com.br/"><img src="https://img.shields.io/badge/🚀_Agência_Noxus-Acessar-39D353?style=for-the-badge&labelColor=0d1117" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://ltzero.itch.io/7earth"><img src="https://img.shields.io/badge/🎮_Jogar_7EARTH-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" /></a>
-  
+  <table>
+    <tr>
+      <td align="center" width="350">
+        <h3>🚀 Agência Noxus</h3>
+        <p>Automação e gestão completa para pedidos de delivery, balcão e mesas.</p>
+        <a href="https://www.agencianoxus.com.br/"><img src="https://img.shields.io/badge/Acessar_a_Plataforma-8A2BE2?style=for-the-badge&logo=rocket&logoColor=white" /></a>
+      </td>
+      <td align="center" width="350">
+        <h3>🎮 7EARTH</h3>
+        <p>Projeto de jogo independente focado em mecânicas divertidas.</p>
+        <a href="https://ltzero.itch.io/7earth"><img src="https://img.shields.io/badge/Jogar_7EARTH-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" /></a>
+      </td>
+    </tr>
+  </table>
+
   <br><br>
   
   <strong>👀 TEM ALGO DOCE CHEGANDO 👀</strong>
@@ -54,14 +66,18 @@ Sou **Lucas Henrique dos Santos Caixeta**, tenho 16 anos e sou de Goiás. Atualm
 
 <br/>
 
-### 📂 Meus Projetos
+### 📊 Estatísticas e Projetos do GitHub
 
-[![Card Banco com TKINTER](https://github-readme-stats.vercel.app/api/pin/?username=LTZER0&repo=Banco-com-TKINTER&theme=tokyonight&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&cache_seconds=86400)](https://github.com/LTZER0/Banco-com-TKINTER)
-
-<br/>
-
-### 📊 Estatísticas do GitHub
-
-![Estatísticas Gerais](https://github-readme-stats.vercel.app/api?username=LTZER0&show_icons=true&locale=pt-br&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&hide_border=false&cache_seconds=86400)
-
-![Linguagens Mais Usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=LTZER0&custom_title=Linguagens&langs_count=5&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&hide_border=false&cache_seconds=86400)
+<div align="center">
+  <a href="https://github.com/LTZER0/Banco-com-TKINTER">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=LTZER0&repo=Banco-com-TKINTER&theme=tokyonight&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&cache_seconds=86400" />
+  </a>
+  
+  <br><br>
+  
+  <img src="https://github-readme-stats.vercel.app/api?username=LTZER0&show_icons=true&locale=pt-br&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&hide_border=false&cache_seconds=86400" />
+  
+  <br><br>
+  
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LTZER0&custom_title=Linguagens&langs_count=5&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&hide_border=false&cache_seconds=86400" />
+</div>
