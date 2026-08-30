@@ -56,19 +56,12 @@ Sou **Lucas Henrique dos Santos Caixeta**, tenho 16 anos e sou de Goiás. Atualm
 
 ### 📂 Meus Projetos
 
-<div align="center">
-
-[![Card Banco com TKINTER](https://github-readme-stats.vercel.app/api/pin/?username=LTZER0&repo=Banco-com-TKINTER&theme=tokyonight&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353)](https://github.com/LTZER0/Banco-com-TKINTER)
-
-</div>
+[![Card Banco com TKINTER](https://github-readme-stats.vercel.app/api/pin/?username=LTZER0&repo=Banco-com-TKINTER&theme=tokyonight&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&v=1)](https://github.com/LTZER0/Banco-com-TKINTER)
 
 <br/>
 
 ### 📊 Estatísticas do GitHub
 
-<div align="center">
+![Estatísticas Gerais](https://github-readme-stats.vercel.app/api?username=LTZER0&show_icons=true&locale=pt-br&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&hide_border=false&v=1)
 
-![Estatísticas Gerais](https://github-readme-stats.vercel.app/api?username=LTZER0&show_icons=true&locale=pt-br&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&hide_border=false)
-![Linguagens Mais Usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=LTZER0&custom_title=Linguagens&langs_count=5&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&hide_border=false)
-
-</div>
+![Linguagens Mais Usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=LTZER0&custom_title=Linguagens&langs_count=5&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&hide_border=false&v=1)
