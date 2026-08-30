@@ -29,6 +29,8 @@
 Sou **Lucas Henrique dos Santos Caixeta**, tenho 16 anos e sou de Goiás. Atualmente, curso o Ensino Médio integrado ao Técnico em **Desenvolvimento de Sistemas** no SESI/SENAI. Tenho um forte foco e paixão por **Desenvolvimento de Jogos**, estudando lógica, algoritmos e arquitetura de software para criar projetos reais, otimizados e divertidos.
 
 🚀 **Criador e Desenvolvedor:** [Agência Noxus](https://www.agencianoxus.com.br/)
+<br>
+👀 **ALGO GRANDE ESTÁ VINDO...** *(Sweety Tower Defense)*
 
 <br/>
 
@@ -56,6 +58,12 @@ Sou **Lucas Henrique dos Santos Caixeta**, tenho 16 anos e sou de Goiás. Atualm
 
   <a href="https://github.com/LTZER0/Banco-com-TKINTER">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=LTZER0&repo=Banco-com-TKINTER&theme=tokyonight&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353" />
+  </a>
+
+  <br><br>
+
+  <a href="https://ltzero.itch.io/7earth">
+    <img src="https://img.shields.io/badge/🎮_Jogar_7EARTH-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" />
   </a>
 
 </div>
