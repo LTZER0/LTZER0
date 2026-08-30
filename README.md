@@ -3,11 +3,9 @@
   
   <br><br>
 
-  <p align="center">
-    <a href="https://github.com/LTZER0?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/LTZER0?style=for-the-badge&color=e3b341&label=ESTRELAS" /></a>
-    <a href="https://github.com/LTZER0?tab=followers"><img src="https://img.shields.io/github/followers/LTZER0?style=for-the-badge&color=58A6FF&label=SEGUIDORES" /></a>
-    <img src="https://komarev.com/ghpvc/?username=LTZER0&style=for-the-badge&color=bf3989&label=VISITAS" />
-  </p>
+  <a href="https://github.com/LTZER0?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/LTZER0?style=for-the-badge&color=e3b341&label=ESTRELAS" /></a>
+  <a href="https://github.com/LTZER0?tab=followers"><img src="https://img.shields.io/github/followers/LTZER0?style=for-the-badge&color=58A6FF&label=SEGUIDORES" /></a>
+  <img src="https://komarev.com/ghpvc/?username=LTZER0&style=for-the-badge&color=bf3989&label=VISITAS" />
 
   <br><br>
 
@@ -58,18 +56,12 @@ Sou **Lucas Henrique dos Santos Caixeta**, tenho 16 anos e sou de Goiás. Atualm
 
 ### 📂 Meus Projetos
 
-<p align="center">
-  <a href="https://github.com/LTZER0/Banco-com-TKINTER">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=LTZER0&repo=Banco-com-TKINTER&theme=tokyonight&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&v=noxus_sweety_v2" />
-  </a>
-</p>
+[![Card Banco com TKINTER](https://github-readme-stats.vercel.app/api/pin/?username=LTZER0&repo=Banco-com-TKINTER&theme=tokyonight&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&cache_seconds=86400)](https://github.com/LTZER0/Banco-com-TKINTER)
 
 <br/>
 
 ### 📊 Estatísticas do GitHub
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LTZER0&show_icons=true&locale=pt-br&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&hide_border=false&v=noxus_sweety_v2" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LTZER0&custom_title=Linguagens&langs_count=5&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&hide_border=false&v=noxus_sweety_v2" />
-</p>
+![Estatísticas Gerais](https://github-readme-stats.vercel.app/api?username=LTZER0&show_icons=true&locale=pt-br&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&hide_border=false&cache_seconds=86400)
+
+![Linguagens Mais Usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=LTZER0&custom_title=Linguagens&langs_count=5&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&hide_border=false&cache_seconds=86400)
