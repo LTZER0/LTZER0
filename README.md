@@ -79,5 +79,5 @@ Tenho um forte foco e paixão por **Desenvolvimento de Jogos**, estudando lógic
   
   <br><br>
   
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LTZER0&custom_title=Linguagens&langs_count=5&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&hide_border=false&cache_seconds=86400" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LTZER0&custom_title=Linguagens&langs_count=5&size_weight=0.5&count_weight=0.5&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&hide_border=false" />
 </div>
