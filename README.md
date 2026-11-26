@@ -70,12 +70,12 @@ Tenho um forte foco e paixão por **Desenvolvimento de Jogos**, estudando lógic
 
 <div align="center">
   <a href="https://github.com/LTZER0/Banco-com-TKINTER">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=LTZER0&repo=Banco-com-TKINTER&theme=tokyonight&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&cache_seconds=86400" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=LTZER0&repo=Banco-com-TKINTER&theme=tokyonight&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&cache_seconds=86399" />
   </a>
   
   <br><br>
   
-  <img src="https://github-readme-stats.vercel.app/api?username=LTZER0&show_icons=true&locale=pt-br&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&hide_border=false&cache_seconds=86400" />
+  <img src="https://github-readme-stats.vercel.app/api?username=LTZER0&show_icons=true&locale=pt-br&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=39d353&hide_border=false&cache_seconds=86399" />
   
   <br><br>
   
