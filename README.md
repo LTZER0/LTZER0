@@ -6,13 +6,7 @@
   <a href="https://github.com/LTZER0?tab=followers"><img src="https://img.shields.io/github/followers/LTZER0?style=for-the-badge&color=2ea043&labelColor=555555&label=SEGUIDORES" alt="Seguidores no GitHub" /></a>
   &nbsp;
   <img src="https://komarev.com/ghpvc/?username=LTZER0&style=for-the-badge&color=2ea043&label=VISITAS" alt="Visitas ao perfil" />
-
-  <br/><br/>
-
-  <code>root@ltzer0:~$ ./init_profile.sh --mode=hacker-green --status=online</code>
 </div>
-
-<br/>
 
 ---
 
