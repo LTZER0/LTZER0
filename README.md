@@ -1,13 +1,11 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:163a21&height=200&section=header&text=Lucas%20Henrique&fontSize=55&fontColor=39D353&animation=twinkling&fontAlignY=35&desc=Developer%20%7C%20Game%20Dev%20%7C%20Estudante&descAlignY=58&descSize=18&descColor=c9d1d9" alt="Banner Lucas Henrique" />
 
-  <a href="https://github.com/LTZER0?tab=repositories&sort=stargazers">
-    <img src="https://img.shields.io/github/stars/LTZER0?style=for-the-badge&color=39D353&labelColor=0d1117&label=ESTRELAS" alt="Estrelas no GitHub" />
-  </a>
-  <a href="https://github.com/LTZER0?tab=followers">
-    <img src="https://img.shields.io/github/followers/LTZER0?style=for-the-badge&color=2ea043&labelColor=0d1117&label=SEGUIDORES" alt="Seguidores no GitHub" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=LTZER0&style=for-the-badge&color=39D353&labelColor=0d1117&label=VISITAS" alt="Visitas ao perfil" />
+  <a href="https://github.com/LTZER0?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/LTZER0?style=for-the-badge&color=2ea043&labelColor=555555&label=ESTRELAS" alt="Estrelas no GitHub" /></a>
+  &nbsp;
+  <a href="https://github.com/LTZER0?tab=followers"><img src="https://img.shields.io/github/followers/LTZER0?style=for-the-badge&color=2ea043&labelColor=555555&label=SEGUIDORES" alt="Seguidores no GitHub" /></a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=LTZER0&style=for-the-badge&color=2ea043&label=VISITAS" alt="Visitas ao perfil" />
 
   <br/><br/>
 
@@ -39,16 +37,12 @@
       <td align="center" width="360">
         <h3>🚀 Agência Noxus</h3>
         <p>Automação e gestão completa para pedidos de delivery, balcão e mesas.</p>
-        <a href="https://www.agencianoxus.com.br/">
-          <img src="https://img.shields.io/badge/Acessar_Plataforma-2ea043?style=for-the-badge&labelColor=0d1117&logo=rocket&logoColor=39D353" alt="Acessar Agência Noxus" />
-        </a>
+        <a href="https://www.agencianoxus.com.br/"><img src="https://img.shields.io/badge/Acessar_Plataforma-2ea043?style=for-the-badge&labelColor=0d1117&logo=rocket&logoColor=39D353" alt="Acessar Agência Noxus" /></a>
       </td>
       <td align="center" width="360">
         <h3>🎮 7EARTH</h3>
         <p>Projeto de jogo independente focado em mecânicas divertidas.</p>
-        <a href="https://ltzero.itch.io/7earth">
-          <img src="https://img.shields.io/badge/Jogar_7EARTH-2ea043?style=for-the-badge&labelColor=0d1117&logo=itch.io&logoColor=39D353" alt="Jogar 7EARTH no itch.io" />
-        </a>
+        <a href="https://ltzero.itch.io/7earth"><img src="https://img.shields.io/badge/Jogar_7EARTH-2ea043?style=for-the-badge&labelColor=0d1117&logo=itch.io&logoColor=39D353" alt="Jogar 7EARTH no itch.io" /></a>
       </td>
     </tr>
   </table>
@@ -99,8 +93,11 @@
 ### 📊 Estatísticas e Destaque no GitHub
 
 <div align="center">
-  <img height="165" src="./profile/stats.svg" alt="Estatísticas do GitHub de Lucas Henrique" />
-  <img height="165" src="./profile/top-langs.svg" alt="Linguagens mais usadas" />
+  <img src="./profile/stats.svg" alt="Estatísticas do GitHub de Lucas Henrique" />
+
+  <br/><br/>
+
+  <img src="./profile/top-langs.svg" alt="Linguagens mais usadas" />
 
   <br/><br/>
 
@@ -108,9 +105,7 @@
 
   <br/><br/>
 
-  <a href="https://github.com/LTZER0/Estudos">
-    <img src="./profile/pin-estudos.svg" alt="Repositório Estudos" />
-  </a>
+  <a href="https://github.com/LTZER0/Estudos"><img src="./profile/pin-estudos.svg" alt="Repositório Estudos" /></a>
 
   <br/><br/>
 
