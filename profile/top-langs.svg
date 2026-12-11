@@ -1,8 +1,8 @@
 
       <svg
-        width="300"
+        width="495"
         height="140"
-        viewBox="0 0 300 140"
+        viewBox="0 0 495 140"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -100,7 +100,7 @@
           rx="6"
           height="99%"
           stroke="#39d353"
-          width="299"
+          width="494"
           fill="#0d1117"
           stroke-opacity="1"
         />
@@ -130,7 +130,7 @@
       
   
       <mask id="rect-mask">
-          <rect x="0" y="0" width="250" height="8" fill="white" rx="5"/>
+          <rect x="0" y="0" width="445" height="8" fill="white" rx="5"/>
         </mask>
         
         <rect
@@ -138,7 +138,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="141.78"
+          width="252.37"
           height="8"
           fill="#3572A5"
         />
@@ -146,9 +146,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="141.78"
+          x="252.37"
           y="0"
-          width="45.55"
+          width="81.09"
           height="8"
           fill="#e34c26"
         />
@@ -156,9 +156,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="187.32999999999998"
+          x="333.46000000000004"
           y="0"
-          width="33.64"
+          width="59.88"
           height="8"
           fill="#f1e05a"
         />
@@ -166,9 +166,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="220.96999999999997"
+          x="393.34000000000003"
           y="0"
-          width="29.02"
+          width="51.66"
           height="8"
           fill="#663399"
         />
