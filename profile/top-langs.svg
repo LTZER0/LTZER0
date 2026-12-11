@@ -97,7 +97,7 @@
           class="card-bg"
           x="0.5"
           y="0.5"
-          rx="4.5"
+          rx="6"
           height="99%"
           stroke="#39d353"
           width="299"
